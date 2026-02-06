@@ -1,0 +1,20 @@
+/**
+ * FullscreenLayout template styles.
+ */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background-color: var(--color-background);
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.padded {
+  padding: var(--spacing-page-y) var(--spacing-page-x);
+}

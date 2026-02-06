@@ -1,0 +1,107 @@
+/**
+ * Platform-specific style overrides.
+ * Handles iOS, Android, and web-specific behaviors.
+ */
+
+/* iOS-specific styles */
+[data-platform="ios"] {
+  /* iOS status bar spacing when in standalone mode */
+  --header-height: 44px;
+
+  /* iOS uses slightly different touch feedback */
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-platform="ios"] button:active,
+[data-platform="ios"] a:active {
+  opacity: 0.7;
+  transition: opacity 0.1s ease;
+}
+
+/* iOS navigation bar style */
+[data-platform="ios"] .header {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="dark"][data-platform="ios"] .header {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Android-specific styles */
+[data-platform="android"] {
+  --header-height: 56px;
+
+  /* Android ripple effect color */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Android Material-style active states */
+[data-platform="android"] button,
+[data-platform="android"] a,
+[data-platform="android"] [role="button"] {
+  position: relative;
+  overflow: hidden;
+}
+
+[data-platform="android"] button::after,
+[data-platform="android"] a::after,
+[data-platform="android"] [role="button"]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+[data-platform="android"] button:active::after,
+[data-platform="android"] a:active::after,
+[data-platform="android"] [role="button"]:active::after {
+  opacity: 0.1;
+}
+
+/* Web-specific styles */
+[data-platform="web"] {
+  --header-height: 56px;
+}
+
+/* Web hover states (not on touch devices) */
+@media (hover: hover) {
+  [data-platform="web"] button:hover,
+  [data-platform="web"] a:hover,
+  [data-platform="web"] [role="button"]:hover {
+    opacity: 0.85;
+  }
+}
+
+/* Momentum scrolling for all platforms */
+.scroll-container {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+/* Pull-to-refresh prevention when embedded in WebView */
+[data-in-webview="true"] {
+  overscroll-behavior-y: none;
+}
+
+/* Keyboard visible adjustments */
+[data-keyboard-visible="true"] {
+  /* Reduce bottom safe area when keyboard is visible */
+  --safe-area-bottom: 0px;
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) {
+  :root {
+    --spacing-page-x: var(--spacing-6);
+  }
+}
+
+/* Bottom navigation safe area on devices with home indicator */
+.bottom-nav {
+  padding-bottom: max(var(--spacing-2), var(--safe-area-bottom));
+}

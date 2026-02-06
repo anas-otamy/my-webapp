@@ -1,0 +1,29 @@
+/**
+ * LoadingScreen component styles.
+ */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-4);
+  min-height: 200px;
+  padding: var(--spacing-8);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: var(--color-overlay);
+  min-height: 100%;
+}
+
+.overlay .message {
+  color: var(--color-text-inverse);
+}
+
+.message {
+  text-align: center;
+}

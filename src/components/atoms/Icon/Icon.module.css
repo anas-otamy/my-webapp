@@ -1,0 +1,59 @@
+/**
+ * Icon component styles.
+ */
+
+.icon {
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* Sizes */
+.xs {
+  width: 14px;
+  height: 14px;
+}
+
+.sm {
+  width: 18px;
+  height: 18px;
+}
+
+.md {
+  width: 24px;
+  height: 24px;
+}
+
+.lg {
+  width: 32px;
+  height: 32px;
+}
+
+.xl {
+  width: 48px;
+  height: 48px;
+}
+
+/* Colors */
+.color-current {
+  color: currentColor;
+}
+
+.color-primary {
+  color: var(--color-text-primary);
+}
+
+.color-secondary {
+  color: var(--color-text-secondary);
+}
+
+.color-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.color-error {
+  color: var(--color-error-600);
+}
+
+.color-success {
+  color: var(--color-success-600);
+}

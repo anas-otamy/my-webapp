@@ -1,0 +1,71 @@
+/**
+ * Toast component styles.
+ */
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-3) var(--spacing-4);
+  margin-bottom: var(--spacing-2);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.2s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.success {
+  background-color: var(--color-success-50);
+  color: var(--color-success-700);
+}
+
+.error {
+  background-color: var(--color-error-50);
+  color: var(--color-error-700);
+}
+
+.warning {
+  background-color: var(--color-warning-50);
+  color: var(--color-warning-700);
+}
+
+.info {
+  background-color: var(--color-info-50);
+  color: var(--color-info-700);
+}
+
+.dismiss {
+  margin-left: auto;
+  padding: var(--spacing-1);
+  border-radius: var(--radius-sm);
+  opacity: 0.7;
+}
+
+.dismiss:hover {
+  opacity: 1;
+}
+
+/* Toast container styles - add to global.css or here */
+:global(.toast-container) {
+  position: fixed;
+  bottom: calc(56px + var(--safe-area-bottom, 0px) + var(--spacing-4));
+  left: var(--spacing-4);
+  right: var(--spacing-4);
+  z-index: 1000;
+  pointer-events: none;
+}
+
+:global(.toast-container) .toast {
+  pointer-events: auto;
+}

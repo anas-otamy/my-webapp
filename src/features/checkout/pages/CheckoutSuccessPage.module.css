@@ -1,0 +1,44 @@
+/**
+ * CheckoutSuccessPage styles.
+ */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  text-align: center;
+  gap: var(--spacing-4);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success-50);
+  margin-bottom: var(--spacing-4);
+}
+
+.message {
+  max-width: 300px;
+}
+
+.orderInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-1);
+  padding: var(--spacing-4);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  margin: var(--spacing-4) 0;
+}
+
+.continueButton {
+  margin-top: var(--spacing-4);
+  max-width: 300px;
+}

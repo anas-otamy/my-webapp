@@ -1,0 +1,37 @@
+/**
+ * CartSummary component styles.
+ */
+
+.container {
+  padding: var(--spacing-4);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+}
+
+.details {
+  margin-bottom: var(--spacing-4);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-2) 0;
+}
+
+.divider {
+  height: 1px;
+  margin: var(--spacing-3) 0;
+  background-color: var(--color-border);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.checkoutButton {
+  margin-top: var(--spacing-2);
+}

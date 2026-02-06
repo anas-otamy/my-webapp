@@ -1,0 +1,41 @@
+/**
+ * PriceDisplay component styles.
+ */
+
+.container {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+/* Sizes */
+.sm {
+  gap: var(--spacing-1);
+}
+
+.lg {
+  gap: var(--spacing-3);
+}
+
+/* Sale price styling */
+.salePrice {
+  color: var(--color-error-600);
+}
+
+/* Compare/original price */
+.comparePrice {
+  text-decoration: line-through;
+}
+
+/* Discount badge */
+.discount {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-0-5) var(--spacing-1-5);
+  background-color: var(--color-error-50);
+  color: var(--color-error-600);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}

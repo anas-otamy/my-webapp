@@ -1,0 +1,7 @@
+/**
+ * ProductListPage styles.
+ */
+
+.container {
+  padding-bottom: var(--spacing-4);
+}
